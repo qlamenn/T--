@@ -1,0 +1,29 @@
+[
+  {
+    "title": "У бабушки в деревне",
+    "author": "Микаэлян Артур Тигранович",
+    "genre": "фентези",
+    "year": 2001,
+    "description": "-",
+    "is_read": false,
+    "is_favorite": false
+  },
+  {
+    "title": "История поездки в заброшеный дом",
+    "author": "Королев Серафим Антонович",
+    "genre": "Ужастик",
+    "year": 1998,
+    "description": "-",
+    "is_read": false,
+    "is_favorite": false
+  },
+  {
+    "title": "17 июля в пятницу",
+    "author": "Ватник Фёдор Святославович",
+    "genre": "повесть",
+    "year": 2009,
+    "description": "-",
+    "is_read": false,
+    "is_favorite": false
+  }
+]
